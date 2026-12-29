@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>moonlighting — the software factory that works the night shift</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: { 950: '#06070d', 900: '#0a0c14', 800: '#101322', 700: '#1a1e30' },
+        moon: { DEFAULT: '#e8ecf8', soft: '#c7d2f0', dim: '#8b94b8' },
+        accent: { DEFAULT: '#8b9cf6', soft: '#b7c3ff', cyan: '#7dd8f0' },
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+}
+</script>
+<link rel="stylesheet" href="{{ (resources.Get "css/moonlighting.css").RelPermalink }}">
+</head>
+<body class="antialiased overflow-x-hidden">
+{{ .Content }}
+</body>
+</html>
