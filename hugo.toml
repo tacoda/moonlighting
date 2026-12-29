@@ -1,0 +1,11 @@
+baseURL = "https://moonlighting.tacoda.dev/"
+title = "moonlighting — the software factory that works the night shift"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT"]
+disableHugoGeneratorInject = true
+
+[module]
+  [[module.imports]]
+    path = "github.com/tacoda/tacoda-hugo-theme"
+
+[security]
+  allowContent = ['^text/html$']

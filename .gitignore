@@ -17,3 +17,6 @@ night-shift/sessions.json
 !.nwave/config.json
 node_modules/
 paseo-plugin/
+# Hugo build output
+/public/
+.hugo_build.lock
